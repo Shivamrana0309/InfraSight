@@ -9,7 +9,7 @@ The frontend utilizes a lightweight **Component-Based Architecture** with locali
 ### Component Flow Diagram
 ```mermaid
 flowchart TD
-    subgraph frontendApp [Frontend App (React/Vite)]
+    subgraph frontendApp ["Frontend App (React/Vite)"]
         Main[main.jsx] --> App[App.jsx]
         
         App --> |Renders| Chart[components/MetricsChart.jsx]
